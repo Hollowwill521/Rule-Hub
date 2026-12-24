@@ -15,5 +15,5 @@ http:
       argument: 'tg'
   script-providers:
     tg-redirect:
-      url: https://raw.githubusercontent.com/Hollowwill521/scripts/main/Telegram%E9%87%8D%E5%AE%9A%E5%90%91/js/Telegram%E9%87%8D%E5%AE%9A%E5%90%91.js
+      url: https://raw.githubusercontent.com/Hollowwill521/scripts/main/Telegram%E9%87%8D%E5%AE%9A%E5%90%91/Telegram%E9%87%8D%E5%AE%9A%E5%90%91.js
       interval: 86400
